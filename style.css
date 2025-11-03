@@ -1,0 +1,89 @@
+*{ margin: 0;
+    box-sizing: border-box;}
+    
+    body{ background-color: rgb(167, 54, 196);
+    width: 100%;}
+    label{ margin-top: 5%;}
+    
+    form{ display: grid;
+        
+    margin-left: 40%;
+    color:rgb(63, 0, 78);
+    font-size: 20px;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    
+    }
+    
+    input {border: 0px;
+        border-bottom: solid 1px;
+        text-align: center;
+      
+    }
+        #nome{ width: 20%;
+        text-align: center;}
+    
+        #endereco{ width: 20%;
+            text-align: center;}
+    
+        #telefone{ width: 20%;
+            text-align: center; }
+            
+        #cep{ width: 20%;
+            text-align: center; }
+    
+        #cnpj{ width: 20%; 
+            text-align: center;}
+    
+        #codigo{ width: 20%; }
+    
+        #cpf{ width: 20%; }
+    
+        #botao{ background-color: rgb(64, 0, 66);
+            color: white;
+            width: 10%;
+            height: 50px;
+            margin-top: 5%;
+            margin-left: 5%;
+        }
+    
+        .modal {
+            display: none; /* escondido por padrão */
+            position: fixed;
+            z-index: 1;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0,0,0,0.5); /* fundo escuro */
+          }
+          
+          /* Caixa do conteúdo */
+          .modal-conteudo {
+            background-color: #fff;
+            margin: 15% auto;
+            padding: 20px;
+            border-radius: 8px;
+            width: 80%;
+            max-width: 400px;
+            text-align: center;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+            animation: aparecer 0.3s ease;
+          }
+          
+          /* Botão fechar */
+          .fechar {
+            float: right;
+            font-size: 22px;
+            cursor: pointer;
+            color: #555;
+          }
+          
+          .fechar:hover {
+            color: #000;
+          }
+          
+          /* Animação */
+          @keyframes aparecer {
+            from {opacity: 0; transform: scale(0.9);}
+            to {opacity: 1; transform: scale(1);}
+          }

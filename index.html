@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <form action="index2.html">
+
+        <label for="nome"> Nome </label>
+        <input type="text" placeholder="nome" id="nome" >
+        
+        <label for="endereço"> Endereço </label>
+        <input type="text" placeholder="endereco" id="endereco" >
+        
+        
+        <label>Tel</label>
+        <input type="text" placeholder="(31)99999-9999" id="telefone"  oninput=telefonemask() maxlength="14">
+        
+        <label id=" cep">CEP</label>
+        <input type="text" placeholder="xx.xxx-xxx"   id="cep" oninput=mascara_cep() maxlength="10">
+        
+        <label for="CPF">  CPF </label>
+        <input type="text" placeholder="xxx.xxx.xxx-xx" id="cpf" oninput=mascara_cpf() maxlength="14"> 
+        
+        
+        <label for="CNPJ">  CNPJ </label>
+        <input type="text" placeholder="XX.XXX.XXX/XXXX-XX" id="cnpj"  oninput=mascara_cnpj() maxlength="22"> 
+        
+        
+        
+        <label for="Código">  Código </label>
+        <input type="text" placeholder=" xx_xx//xxx-xxx.9.xxx" id="codigo"  oninput=mascara_codigo() maxlength="20"> 
+        
+        <button id="botao"> Enviar </button>
+        
+        
+        
+        
+        
+           
+           
+
+            <div id="modal" class="modal">
+                <div class="modal-conteudo">
+                  <span class="fechar">&times;</span>
+                  <h2>Formulário concluído!</h2>
+                  <p>Seus dados foram enviados com sucesso.</p>
+                </div>
+              </div>
+            
+              <script src="script.js"></script>
+            </form>
+</body>
+</html>
